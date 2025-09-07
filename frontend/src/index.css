@@ -1,0 +1,10 @@
+@import "tailwindcss";
+
+@font-face{
+      font-family: aeonik;
+      src: url(/AeonikTRIAL-Regular.otf);
+}
+
+/* * {
+  outline: 1px solid red;
+} */
