@@ -2,9 +2,8 @@ import React from 'react'
 import { Link, useNavigate } from 'react-router-dom'
 import { useForm } from 'react-hook-form'
 import { nanoid } from 'nanoid'
-import { asyncRegisterUser } from '../../store/actions/userAction'
+import { asyncRegisterUser } from '../store/actions/userAction'
 import { useDispatch } from 'react-redux';
-import {  } from "module";
 
 const Register = () => {
 

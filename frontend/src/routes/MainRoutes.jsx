@@ -1,10 +1,12 @@
 import { Route, Routes } from 'react-router-dom'
-import Home  from "../pages/user/Home.jsx";
-import Products  from "../pages/user/Products.jsx";
-import Login  from "../pages/user/Login.jsx";
-import Register  from "../pages/user/Register.jsx";
-import CreateProduct from '../pages/admin/CreateProduct.jsx';
-import ProductDetails from '../pages/admin/ProductDetails.jsx';
+import Home from '../pages/Home'
+import Products from '../pages/Products'
+import Login from '../pages/Login'
+import Register from '../pages/Register'
+import ProductDetails from '../pages/admin/ProductDetails'
+import CreateProduct from '../pages/admin/CreateProduct'
+import UserProfile from '../pages/user/UserProfile'
+
 
 const MainRoutes = () => {
   return (
@@ -16,6 +18,7 @@ const MainRoutes = () => {
                         <Route path='/login' element={ <Login/> }/>
                         <Route path='/register' element={ <Register/> }/>
                         <Route path="/product-det/:id" element={ <ProductDetails />} />
+                        <Route path="/user-profile" element={ <UserProfile />} />
                         
                         <Route path='/admin/create-product' element={ <CreateProduct/> }/>
                         {/* <Route path='/cart' element={ <Cart/> }/> */}

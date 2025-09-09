@@ -11,7 +11,7 @@ export const asyncCurrentuser = () => async (dispatch, setState) => {
                   dispatch(loaduser(currentUser));
             }
             else {
-                  toast.error('User Not Found!');
+                  toast.error('Log in Now');
             }
       }
       catch(error){
@@ -22,9 +22,10 @@ export const asyncCurrentuser = () => async (dispatch, setState) => {
 export const asyncLogoutUser = (user) => async (dispatch, setState) => {
       try {
             localStorage.removeItem('user');
-            console.log('user Logged Out');
-            
-      } catch (error) {
+            dispatch(removeuser());
+            toast.success('User Logged out Successfully!');
+      } 
+      catch (error) {
             toast.error(error);     
       }
 }
@@ -34,11 +35,11 @@ export const asyncLoginUser = (user) => async (dispatch, getState) => {
       try {
            const {data} = await axios.get(`/users?email=${user.email}&password=${user.password}`);
            localStorage.setItem('user',JSON.stringify(data[0]));
-            // console.log(data);
-           toast.success('User Successfully Loged in!')     ;
+           
+           toast.success(" User Logged in Successfully!");
       } 
       catch (error) {
-            toast.error('User Not Found!')
+            console.log(error);
       }
 }
 
@@ -49,5 +50,31 @@ export const asyncRegisterUser = (user) => async (dispatch, getState) => {
 
       } catch (error) {
             toast.error('',error)
+      }
+}
+
+
+export const asyncUpdateUser = (id, user) => async ( dispatch, getState) => {
+      try {
+            const {data} = await axios.patch('/users/' + id, user);
+            localStorage.setItem('user',JSON.stringify(data));
+            dispatch(asyncCurrentuser());
+            
+            toast.success('User Updated Successfully!');
+      } 
+      catch (error) {
+            console.log(error);
+            
+      }
+}
+
+export const asyncDeleteProduct = (id) => async (dispatch, getState) => {
+      try{
+            await axios.delete('/users/' + id);
+            dispatch(asyncLogoutUser());
+            toast.success('User Deleted Successfully!');
+      }
+      catch(error){
+            console.log(error);
       }
 }

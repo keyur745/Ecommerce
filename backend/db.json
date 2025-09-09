@@ -5,6 +5,7 @@
       "username": "admin",
       "email": "admin@gmail.com",
       "password": "admin123",
+      "profilePic": "",
       "isAdmin": true
     },
     {
@@ -12,13 +13,15 @@
       "username": "keyur74",
       "email": "keyur@gmail.com",
       "password": "123456",
+      "profilePic": "",
       "isAdmin": false
     },
     {
-      "id": "yI7mMc8P0wnsl6OCbzU87",
+      "id": "L9fG9s2hpd-Kxyuf-wfGb",
       "username": "Namra",
-      "email": "namra@gmial.com",
+      "email": "namra@gmail.com",
       "password": "nam123",
+      "profilePic": "https://images.pexels.com/photos/1043471/pexels-photo-1043471.jpeg",
       "isAdmin": false
     }
   ],
@@ -26,7 +29,7 @@
     {
       "id": "1",
       "title": "Fjallraven - Foldsack No. 1 Backpack, Fits 15 Laptops",
-      "price": "105",
+      "price": "100",
       "description": "Your perfect pack for everyday use and walks in the forest. Stash your laptop (up to 15 inches) in the padded sleeve, your everyday",
       "category": "men's clothing",
       "image": "https://fakestoreapi.com/img/81fPKd-2AYL._AC_SL1500_t.png"
